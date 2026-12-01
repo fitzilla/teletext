@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-11-29T21:05:07.255Z",
+  "fetched": "2026-12-01T21:47:01.759Z",
   "items": [
+    {
+      "title": "Football clubs given stamp of approval in collection",
+      "summary": "Newcastle United, Arsenal, Manchester City, Chelsea, and Tottenham Hotspur have two stamps each.",
+      "published": "2026-12-01T06:21:02.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5xq7vne6zo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "'Matthias Jaissle is very much winning me over'",
       "summary": "Newcastle fan Raul Kohli is excited by Matthias Jaissle's style of play after beating Brighton.",
@@ -43,12 +49,6 @@
       "summary": "Newcastle fan Raul Kohli isn't happy with signings made during the last two seasons",
       "published": "2026-11-13T09:52:17.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/cx5y18dv0r2po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Fans 'deserve better' than derby bubble policing",
-      "summary": "December's Tyne-Wear derby is designated a bubble fixture, severely restricting fan movement.",
-      "published": "2026-11-11T06:11:24.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6jrwrx2r4vjo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
