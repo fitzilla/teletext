@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-02T17:10:50.249Z",
+  "fetched": "2026-12-03T18:58:28.493Z",
   "items": [
+    {
+      "title": "Newcastle fan says Jaissle on verge of Magpies 'folklore'",
+      "summary": "Newcastle United fan Raul Kohli on another win for the Magpies, this time over Manchester United.",
+      "published": "2026-12-03T09:42:23.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmze7jnjp0l7o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "MP wants debrief of derby bubble policing decision",
       "summary": "A Sunderland MP says strict derby policing should not be necessary for a football match in 2026.",
@@ -43,12 +49,6 @@
       "summary": "Former Newcastle defender Nikos Dabizas spoke to BBC Radio Newcastle about his favourite centre-back partner he played with during his time at the club.",
       "published": "2026-11-20T11:40:52.000Z",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm5y10250egeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "'I tried my best' - Jaissle on attempt to keep Guimaraes",
-      "summary": "Newcastle United manager Matthias Jaissle says he \"tried his best\" to keep Bruno Guimaraes at the club as the Brazilian returns to St James' Park on Saturday in an Arsenal shirt.",
-      "published": "2026-11-19T17:44:23.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmwy8ep46zgno?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
