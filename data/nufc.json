@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-03T18:58:28.493Z",
+  "fetched": "2026-12-04T09:52:25.471Z",
   "items": [
+    {
+      "title": "What is it like inside a football derby bubble?",
+      "summary": "A fan who has done half a dozen bubble trips says they are not a good arrangement.",
+      "published": "2026-12-04T06:09:54.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mr201njyo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Newcastle fan says Jaissle on verge of Magpies 'folklore'",
       "summary": "Newcastle United fan Raul Kohli on another win for the Magpies, this time over Manchester United.",
@@ -43,12 +49,6 @@
       "summary": "BBC Sport's Alex Howell shares his player ratings for Newcastle and Arsenal's 2-2 draw in the Premier League - and you can rate the players too.",
       "published": "2026-11-21T19:29:48.000Z",
       "link": "https://www.bbc.co.uk/sport/football/articles/cq4gn97e8ee4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Howey more like a 'continental defender' - Dabizas",
-      "summary": "Former Newcastle defender Nikos Dabizas spoke to BBC Radio Newcastle about his favourite centre-back partner he played with during his time at the club.",
-      "published": "2026-11-20T11:40:52.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm5y10250egeo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
