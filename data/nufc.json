@@ -1,11 +1,23 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-04T09:52:25.471Z",
+  "fetched": "2026-12-04T18:36:18.755Z",
   "items": [
+    {
+      "title": "'The Tyne-Wear derby is all they've got to go for'",
+      "summary": "Newcastle fan Raul Kohli is confident about Sunday's Tyne-Wear match-up, Sunderland fan Eleanor McCabe? Less so",
+      "published": "2026-12-04T16:23:00.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c63rg15y8nypo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Alan Shearer up for the Tyne-Wear derby fight",
+      "summary": "Newcastle and Sunderland play against each other on Saturday.",
+      "published": "2026-12-04T14:22:00.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cm2kl9w8dqg7o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "What is it like inside a football derby bubble?",
       "summary": "A fan who has done half a dozen bubble trips says they are not a good arrangement.",
-      "published": "2026-12-04T06:09:54.000Z",
+      "published": "2026-12-04T11:51:12.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mr201njyo?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -37,18 +49,6 @@
       "summary": "The Newcastle United defender was given a six-month ban at Newcastle Magistrates' Court.",
       "published": "2026-11-27T10:34:09.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c6wy43d3ry12o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Cities bid to host Women's World Cup matches",
-      "summary": "Newcastle and Sunderland are among the clubs hoping to stage matches at the 2035 Women's World Cup.",
-      "published": "2026-11-23T18:09:41.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/ck792eld73vvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Madueke 'a consistent threat' - Newcastle v Arsenal player ratings",
-      "summary": "BBC Sport's Alex Howell shares his player ratings for Newcastle and Arsenal's 2-2 draw in the Premier League - and you can rate the players too.",
-      "published": "2026-11-21T19:29:48.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq4gn97e8ee4o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

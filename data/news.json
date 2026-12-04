@@ -1,17 +1,41 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-04T09:52:25.371Z",
+  "fetched": "2026-12-04T18:36:18.630Z",
   "items": [
     {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "published": "2026-12-04T07:12:22.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+      "published": "2026-12-04T15:32:43.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+      "summary": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
+      "published": "2026-12-04T13:27:20.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "published": "2026-12-04T18:19:52.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "published": "2026-12-04T14:19:25.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "published": "2026-12-04T18:34:47.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
       "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
-      "published": "2026-12-04T05:58:39.000Z",
+      "published": "2026-12-04T13:30:23.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -21,34 +45,10 @@
       "link": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-      "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
-      "published": "2026-12-04T09:21:24.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-      "published": "2026-12-04T09:37:17.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
-      "summary": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
-      "published": "2026-12-03T22:10:56.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "published": "2026-12-04T07:16:32.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "The record-breaking year of UK weather, and what 2027 has in store",
-      "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
-      "published": "2026-12-04T00:56:00.000Z",
-      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss"
+      "title": "Man, 28, denies killing politician Ann Widdecombe",
+      "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
+      "published": "2026-12-04T16:43:44.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
