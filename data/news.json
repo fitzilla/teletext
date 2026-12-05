@@ -1,18 +1,12 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-04T18:36:18.630Z",
+  "fetched": "2026-12-05T01:28:57.265Z",
   "items": [
     {
       "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
       "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
       "published": "2026-12-04T15:32:43.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-      "summary": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
-      "published": "2026-12-04T13:27:20.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
@@ -33,16 +27,22 @@
       "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
-      "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
-      "published": "2026-12-04T13:30:23.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss"
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "published": "2026-12-04T22:26:29.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Watch: Packages stolen from doorways tracked by BBC",
-      "summary": "Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.",
-      "published": "2026-12-04T05:59:48.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss"
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
+      "published": "2026-12-05T01:10:02.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+      "published": "2026-12-04T20:03:12.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Man, 28, denies killing politician Ann Widdecombe",
