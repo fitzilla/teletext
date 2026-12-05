@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-04T18:36:18.755Z",
+  "fetched": "2026-12-05T18:34:01.036Z",
   "items": [
+    {
+      "title": "Burn extends Newcastle deal until summer of 2028",
+      "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+      "published": "2026-12-05T11:41:23.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "'The Tyne-Wear derby is all they've got to go for'",
       "summary": "Newcastle fan Raul Kohli is confident about Sunday's Tyne-Wear match-up, Sunderland fan Eleanor McCabe? Less so",
@@ -10,7 +16,7 @@
     },
     {
       "title": "Alan Shearer up for the Tyne-Wear derby fight",
-      "summary": "Newcastle and Sunderland play against each other on Saturday.",
+      "summary": "Newcastle and Sunderland play against each other on Sunday.",
       "published": "2026-12-04T14:22:00.000Z",
       "link": "https://www.bbc.co.uk/news/videos/cm2kl9w8dqg7o?at_medium=RSS&at_campaign=rss"
     },
@@ -43,12 +49,6 @@
       "summary": "Newcastle fan Raul Kohli is excited by Matthias Jaissle's style of play after beating Brighton.",
       "published": "2026-11-29T19:23:11.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/cmqj5wr4pdpgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Botman banned from driving for using phone at wheel",
-      "summary": "The Newcastle United defender was given a six-month ban at Newcastle Magistrates' Court.",
-      "published": "2026-11-27T10:34:09.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy43d3ry12o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
