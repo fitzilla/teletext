@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-06T23:30:15.656Z",
+  "fetched": "2026-12-07T05:38:25.417Z",
   "items": [
+    {
+      "title": "Were Sunderland 'lucky' with penalty decisions?",
+      "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "published": "2026-12-07T00:03:34.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
       "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
@@ -43,12 +49,6 @@
       "summary": "Newcastle United fan Raul Kohli on another win for the Magpies, this time over Manchester United.",
       "published": "2026-12-03T09:42:23.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/cmze7jnjp0l7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "MP wants debrief of derby bubble policing decision",
-      "summary": "A Sunderland MP says strict derby policing should not be necessary for a football match in 2026.",
-      "published": "2026-12-02T16:26:15.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cjg46ngqd179o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
