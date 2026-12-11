@@ -1,7 +1,19 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-08T18:53:46.858Z",
+  "fetched": "2026-12-11T15:36:47.091Z",
   "items": [
+    {
+      "title": "'Woltemade gets in our side so easily,' argues Newcastle fan",
+      "summary": "Newcastle fan Raul Kohli thinks Newcastle made a big mistake in letting Nick Woltemade go out on loan to Juventus",
+      "published": "2026-12-11T08:35:33.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwg7l4m12rr3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Have Newcastle made a mistake letting Woltemade go?",
+      "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
+      "published": "2026-12-11T07:45:43.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Townsend and Hart on Dedic's red card",
       "summary": "Townsend and Hart on Dedic's red card",
@@ -37,18 +49,6 @@
       "summary": "Newcastle and Sunderland play against each other on Sunday.",
       "published": "2026-12-04T14:22:00.000Z",
       "link": "https://www.bbc.co.uk/news/videos/cm2kl9w8dqg7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "What is it like inside a football derby bubble?",
-      "summary": "A fan who has done half a dozen bubble trips says they are not a good arrangement.",
-      "published": "2026-12-04T11:51:12.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mr201njyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Newcastle fan says Jaissle on verge of Magpies 'folklore'",
-      "summary": "Newcastle United fan Raul Kohli on another win for the Magpies, this time over Manchester United.",
-      "published": "2026-12-03T09:42:23.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmze7jnjp0l7o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
