@@ -1,13 +1,7 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-13T11:06:57.934Z",
+  "fetched": "2026-12-14T02:35:06.620Z",
   "items": [
-    {
-      "title": "Is Fernandez-Pardo the solution for Newcastle's striker problem?",
-      "summary": "Speaking on Match of the Day, former Premier League midfielder Thomas Hitzlsperger says Matias Fernandez-Pardo could be the answer to Newcastle's goal-scoring problems after the Belgium striker scored twice in their 3-0 win at Ipswich Town.",
-      "published": "2026-12-12T23:47:35.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o?at_medium=RSS&at_campaign=rss"
-    },
     {
       "title": "'Woltemade gets in our side so easily,' argues Newcastle fan",
       "summary": "Newcastle fan Raul Kohli thinks Newcastle made a big mistake in letting Nick Woltemade go out on loan to Juventus",
@@ -49,6 +43,12 @@
       "summary": "Newcastle fan Raul Kohli is confident about Sunday's Tyne-Wear match-up, Sunderland fan Eleanor McCabe? Less so",
       "published": "2026-12-04T16:23:00.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/c63rg15y8nypo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Alan Shearer up for the Tyne-Wear derby fight",
+      "summary": "Newcastle and Sunderland play against each other on Sunday.",
+      "published": "2026-12-04T14:22:00.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cm2kl9w8dqg7o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
