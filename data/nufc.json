@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-14T02:35:06.620Z",
+  "fetched": "2026-12-15T14:15:39.120Z",
   "items": [
+    {
+      "title": "Club legend returns to open new sports facilities",
+      "summary": "Former Newcastle United striker Shola Ameobi returned to Walker to open new sports facilities.",
+      "published": "2026-12-14T20:41:02.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzk4y338o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "'Woltemade gets in our side so easily,' argues Newcastle fan",
       "summary": "Newcastle fan Raul Kohli thinks Newcastle made a big mistake in letting Nick Woltemade go out on loan to Juventus",
@@ -43,12 +49,6 @@
       "summary": "Newcastle fan Raul Kohli is confident about Sunday's Tyne-Wear match-up, Sunderland fan Eleanor McCabe? Less so",
       "published": "2026-12-04T16:23:00.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/c63rg15y8nypo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Alan Shearer up for the Tyne-Wear derby fight",
-      "summary": "Newcastle and Sunderland play against each other on Sunday.",
-      "published": "2026-12-04T14:22:00.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm2kl9w8dqg7o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
