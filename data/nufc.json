@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-15T14:15:39.120Z",
+  "fetched": "2026-12-16T07:05:12.343Z",
   "items": [
+    {
+      "title": "Webb unpicks Newcastle penalty shout",
+      "summary": "Howard Webb has backed the VAR over Newcastle's claims for a penalty in their 1-0 defeat to Sunderland earlier this month.",
+      "published": "2026-12-15T17:39:27.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwnv4017032no?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Club legend returns to open new sports facilities",
       "summary": "Former Newcastle United striker Shola Ameobi returned to Walker to open new sports facilities.",
@@ -43,12 +49,6 @@
       "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
       "published": "2026-12-05T11:41:23.000Z",
       "link": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "'The Tyne-Wear derby is all they've got to go for'",
-      "summary": "Newcastle fan Raul Kohli is confident about Sunday's Tyne-Wear match-up, Sunderland fan Eleanor McCabe? Less so",
-      "published": "2026-12-04T16:23:00.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c63rg15y8nypo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
