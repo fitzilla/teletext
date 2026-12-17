@@ -1,42 +1,30 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-17T18:47:07.525Z",
+  "fetched": "2026-12-17T22:38:04.086Z",
   "items": [
     {
-      "title": "Watch: Key measures in Burnham's 10-year plan",
-      "summary": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.",
-      "published": "2026-12-17T14:49:02.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "published": "2026-12-17T20:47:12.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "published": "2026-12-17T17:26:57.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "What's in the prime minister's 10-year plan?",
+      "title": "What's in the prime minister's plan?",
       "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
       "published": "2026-12-17T14:24:29.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Does Andy Burnham's 10-year plan add up?",
-      "summary": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
-      "published": "2026-12-17T17:14:37.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss"
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "published": "2026-12-17T22:21:37.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-      "summary": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
-      "published": "2026-12-17T17:48:25.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Watch: What's next for Trump after the House overrides his Epstein veto?",
-      "summary": "The US House of Representatives has voted 415-5 to block President Donald Trump's veto of a bill to release more Epstein files. The BBC's North America editor Sarah Smith explains.",
-      "published": "2026-12-17T17:48:48.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss"
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+      "published": "2026-12-17T18:26:09.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "How MI5 stopped an Iran 'assassination' plot in London",
@@ -49,6 +37,18 @@
       "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
       "published": "2026-12-17T15:52:53.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Flu warning ahead of Christmas parties",
+      "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+      "published": "2026-12-17T13:38:04.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "published": "2026-12-17T16:38:34.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
