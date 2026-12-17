@@ -1,7 +1,19 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-17T13:36:04.713Z",
+  "fetched": "2026-12-17T18:47:07.654Z",
   "items": [
+    {
+      "title": "Jaissle on Newcastle's new stadium plans",
+      "summary": "Matthias Jaissle talks about Newcastle's plans to build a new stadium rather than redevelop St James' Park.",
+      "published": "2026-12-17T17:12:56.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c9j3kkzvem4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "When is the EFL Cup semi-final draw?",
+      "summary": "The semi-final draw for this season's EFL Cup will take place later this week",
+      "published": "2026-12-17T16:45:05.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "'It's the right move!' - Newcastle fans react to new stadium plans",
       "summary": "Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future.",
@@ -27,12 +39,6 @@
       "link": "https://www.bbc.co.uk/news/videos/ckd61d6q6wd0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "When is the EFL Cup semi-final draw?",
-      "summary": "The semi-final draw for this season's EFL Cup will take place later this week",
-      "published": "2026-12-16T14:02:39.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "Newcastle confirm plan to leave St James' Park",
       "summary": "Newcastle United have announced plans to leave St James' Park and build a new 66,000-capacity stadium in the city in the early 2030s.",
       "published": "2026-12-16T13:49:02.000Z",
@@ -43,12 +49,6 @@
       "summary": "Newcastle fan Raul Kohli praises Matthias Jaissle's tactical tweak in the Ipswich win.",
       "published": "2026-12-16T12:00:37.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/ckj05l3m034zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Webb unpicks Newcastle penalty shout",
-      "summary": "Howard Webb has backed the VAR over Newcastle's claims for a penalty in their 1-0 defeat to Sunderland earlier this month.",
-      "published": "2026-12-15T17:39:27.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwnv4017032no?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
