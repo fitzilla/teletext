@@ -1,39 +1,33 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-18T01:53:22.556Z",
+  "fetched": "2026-12-18T07:36:58.804Z",
   "items": [
     {
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-      "published": "2026-12-17T20:47:12.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+      "title": "'Judge me on the cost of living' says Burnham",
+      "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+      "published": "2026-12-18T06:00:23.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "What's in the prime minister's plan?",
-      "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-      "published": "2026-12-17T14:24:29.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "published": "2026-12-17T23:57:19.000Z",
+      "published": "2026-12-18T05:44:39.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
       "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "published": "2026-12-18T00:42:48.000Z",
+      "published": "2026-12-18T02:38:57.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "How MI5 stopped an Iran 'assassination' plot in London",
-      "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
-      "published": "2026-12-17T18:28:09.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+      "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
+      "summary": "Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.",
+      "published": "2026-12-18T06:04:01.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "'Chaos phase of cyber security is here': How one AI tool is supercharging hacking",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "published": "2026-12-18T00:32:48.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
@@ -45,10 +39,16 @@
       "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Medical experts submit new report to challenge Letby appeal evidence",
-      "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
-      "published": "2026-12-17T15:52:53.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss"
+      "title": "How MI5 stopped an Iran 'assassination' plot in London",
+      "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
+      "published": "2026-12-17T18:28:09.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "published": "2026-12-18T00:34:48.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
