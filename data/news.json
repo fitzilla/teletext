@@ -1,6 +1,6 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-17T22:38:04.086Z",
+  "fetched": "2026-12-18T01:53:22.556Z",
   "items": [
     {
       "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
@@ -17,13 +17,13 @@
     {
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "published": "2026-12-17T22:21:37.000Z",
+      "published": "2026-12-17T23:57:19.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-      "published": "2026-12-17T18:26:09.000Z",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "published": "2026-12-18T00:42:48.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -33,22 +33,22 @@
       "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "published": "2026-12-18T00:32:48.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "published": "2026-12-18T00:01:55.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Medical experts submit new report to challenge Letby appeal evidence",
       "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
       "published": "2026-12-17T15:52:53.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Flu warning ahead of Christmas parties",
-      "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
-      "published": "2026-12-17T13:38:04.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "published": "2026-12-17T16:38:34.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
