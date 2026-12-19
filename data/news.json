@@ -1,12 +1,18 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-18T22:57:47.256Z",
+  "fetched": "2026-12-19T01:55:04.687Z",
   "items": [
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-      "published": "2026-12-18T22:41:40.000Z",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "published": "2026-12-18T23:54:54.000Z",
       "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+      "published": "2026-12-19T00:27:37.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
@@ -43,12 +49,6 @@
       "summary": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
       "published": "2026-12-18T12:28:24.000Z",
       "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "published": "2026-12-18T19:55:02.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
