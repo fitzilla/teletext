@@ -1,12 +1,30 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-19T01:55:04.687Z",
+  "fetched": "2026-12-19T07:18:23.252Z",
   "items": [
+    {
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+      "published": "2026-12-19T03:02:12.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "published": "2026-12-18T23:54:54.000Z",
       "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "published": "2026-12-19T00:16:22.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+      "summary": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+      "published": "2026-12-19T04:28:08.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
@@ -15,22 +33,10 @@
       "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-      "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-      "published": "2026-12-18T16:03:19.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
       "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
       "published": "2026-12-18T16:36:56.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
-      "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-      "published": "2026-12-18T20:19:17.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
@@ -39,16 +45,10 @@
       "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Government publishes data on foreign national convictions after legal challenge",
-      "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
-      "published": "2026-12-18T19:55:04.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-      "summary": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
-      "published": "2026-12-18T12:28:24.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss"
+      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+      "summary": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+      "published": "2026-12-18T22:46:45.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
