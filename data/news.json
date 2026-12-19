@@ -1,11 +1,17 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-19T13:27:48.831Z",
+  "fetched": "2026-12-19T17:47:01.385Z",
   "items": [
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "published": "2026-12-19T17:22:40.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Cambridge chancellor denies misconduct towards students after university investigation",
       "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-      "published": "2026-12-19T10:25:40.000Z",
+      "published": "2026-12-19T14:49:15.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -15,31 +21,13 @@
       "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-      "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
-      "published": "2026-12-19T00:27:37.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
+      "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+      "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
+      "published": "2026-12-19T17:16:57.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "published": "2026-12-19T12:37:58.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "published": "2026-12-19T13:01:23.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-      "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-      "published": "2026-12-19T13:17:05.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "The best albums and songs of 2026",
+      "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
       "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
       "published": "2026-12-19T00:00:00.000Z",
       "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss"
@@ -49,6 +37,18 @@
       "summary": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
       "published": "2026-12-19T05:57:02.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "published": "2026-12-19T01:13:58.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "You love your partner, but whose family gets you for Christmas?",
+      "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+      "published": "2026-12-19T01:09:04.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
