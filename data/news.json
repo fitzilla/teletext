@@ -1,6 +1,6 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-19T17:47:01.385Z",
+  "fetched": "2026-12-19T20:46:34.394Z",
   "items": [
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -27,6 +27,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+      "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+      "published": "2026-12-19T13:17:05.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
       "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
       "published": "2026-12-19T00:00:00.000Z",
@@ -43,12 +49,6 @@
       "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
       "published": "2026-12-19T01:13:58.000Z",
       "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "You love your partner, but whose family gets you for Christmas?",
-      "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
-      "published": "2026-12-19T01:09:04.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
