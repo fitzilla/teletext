@@ -1,7 +1,19 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-19T17:47:01.526Z",
+  "fetched": "2026-12-20T03:08:02.245Z",
   "items": [
+    {
+      "title": "How Brentford's substitute keeper was caught in 'perfect storm'",
+      "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+      "published": "2026-12-20T00:34:23.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqr7g7dpvp88o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+      "published": "2026-12-20T00:01:33.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Jaissle's improving Newcastle are Premier League's best away team",
       "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
@@ -37,18 +49,6 @@
       "summary": "Newcastle United announce plan to build new stadium",
       "published": "2026-12-16T20:56:58.000Z",
       "link": "https://www.bbc.co.uk/sport/videos/cw62pp4q7lrmo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Unpicking Newcastle United's new stadium dream",
-      "summary": "BBC Radio Newcastle's Matthew Raisbeck explains the club's vague plans for a new stadium.",
-      "published": "2026-12-16T18:41:25.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/ckd61d6q6wd0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Newcastle confirm plan to leave St James' Park",
-      "summary": "Newcastle United have announced plans to leave St James' Park and build a new 66,000-capacity stadium in the city in the early 2030s.",
-      "published": "2026-12-16T13:49:02.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c9y7rlzy45ymo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
