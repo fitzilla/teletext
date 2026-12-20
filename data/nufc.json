@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-20T03:08:02.245Z",
+  "fetched": "2026-12-20T09:37:49.242Z",
   "items": [
+    {
+      "title": "Can you recall what's been going on this week?",
+      "summary": "Try the North East and Cumbria quiz - it's sure to be an out-of-this world experience.",
+      "published": "2026-12-20T07:18:43.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ck868887peddo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "How Brentford's substitute keeper was caught in 'perfect storm'",
       "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
@@ -43,12 +49,6 @@
       "summary": "An Ipswich pub's pints leaderboard of Premier League football supporters goes viral on social media.",
       "published": "2026-12-17T07:05:53.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cw772pp7xk0lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Newcastle United announce plan to build new stadium",
-      "summary": "Newcastle United announce plan to build new stadium",
-      "published": "2026-12-16T20:56:58.000Z",
-      "link": "https://www.bbc.co.uk/sport/videos/cw62pp4q7lrmo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
