@@ -1,6 +1,6 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-20T19:30:49.677Z",
+  "fetched": "2026-12-20T22:59:21.544Z",
   "items": [
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -29,7 +29,7 @@
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published": "2026-12-20T15:50:30.000Z",
+      "published": "2026-12-20T22:19:15.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -39,16 +39,16 @@
       "link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "published": "2026-12-20T21:06:14.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
       "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "published": "2026-12-20T15:29:13.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "published": "2026-12-20T13:11:23.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
