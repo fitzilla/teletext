@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-20T19:30:49.704Z",
+  "fetched": "2026-12-21T18:03:20.029Z",
   "items": [
+    {
+      "title": "Dementia group shares football memories with Newcastle U21s",
+      "summary": "A dementia centre in North Tyneside has been getting to know Newcastle United's Under-21s.",
+      "published": "2026-12-21T16:14:20.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cv5yy866wk1do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "How Brentford's substitute keeper was caught in 'perfect storm'",
       "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
@@ -43,12 +49,6 @@
       "summary": "Newcastle United announce plan to build new stadium",
       "published": "2026-12-16T20:56:58.000Z",
       "link": "https://www.bbc.co.uk/sport/videos/cw62pp4q7lrmo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Unpicking Newcastle United's new stadium dream",
-      "summary": "BBC Radio Newcastle's Matthew Raisbeck explains the club's vague plans for a new stadium.",
-      "published": "2026-12-16T18:41:25.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/ckd61d6q6wd0o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
