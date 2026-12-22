@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-21T18:03:20.029Z",
+  "fetched": "2026-12-22T20:56:24.101Z",
   "items": [
+    {
+      "title": "'Faster than a brown bear' - Barnes and Newcastle's rapid attack",
+      "summary": "Is Newcastle's strong away record down to their speedy forward line?",
+      "published": "2026-12-22T18:50:38.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm799nvgrx9do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Dementia group shares football memories with Newcastle U21s",
       "summary": "A dementia centre in North Tyneside has been getting to know Newcastle United's Under-21s.",
@@ -43,12 +49,6 @@
       "summary": "An Ipswich pub's pints leaderboard of Premier League football supporters goes viral on social media.",
       "published": "2026-12-17T07:05:53.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cw772pp7xk0lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Newcastle United announce plan to build new stadium",
-      "summary": "Newcastle United announce plan to build new stadium",
-      "published": "2026-12-16T20:56:58.000Z",
-      "link": "https://www.bbc.co.uk/sport/videos/cw62pp4q7lrmo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
