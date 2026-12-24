@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-22T20:56:24.101Z",
+  "fetched": "2026-12-24T06:57:28.755Z",
   "items": [
+    {
+      "title": "TV kick-offs make fans' festive travel woes worse",
+      "summary": "Limited Boxing Day travel is not new for football fans, but more late kick-offs mean less choice.",
+      "published": "2026-12-24T06:12:18.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ckvggxvz4zeyo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "'Faster than a brown bear' - Barnes and Newcastle's rapid attack",
       "summary": "Is Newcastle's strong away record down to their speedy forward line?",
@@ -43,12 +49,6 @@
       "summary": "Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future.",
       "published": "2026-12-17T09:51:37.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/cw62ppr0dyr1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Pub scoreboard shows which away fans drink the most",
-      "summary": "An Ipswich pub's pints leaderboard of Premier League football supporters goes viral on social media.",
-      "published": "2026-12-17T07:05:53.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cw772pp7xk0lo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
