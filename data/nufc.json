@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-24T06:57:28.755Z",
+  "fetched": "2026-12-24T14:39:53.463Z",
   "items": [
+    {
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "published": "2026-12-24T13:56:24.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "TV kick-offs make fans' festive travel woes worse",
       "summary": "Limited Boxing Day travel is not new for football fans, but more late kick-offs mean less choice.",
@@ -43,12 +49,6 @@
       "summary": "Matthias Jaissle talks about Newcastle's plans to build a new stadium rather than redevelop St James' Park.",
       "published": "2026-12-17T17:12:56.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/c9j3kkzvem4eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "'It's the right move!' - Newcastle fans react to new stadium plans",
-      "summary": "Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future.",
-      "published": "2026-12-17T09:51:37.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cw62ppr0dyr1o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

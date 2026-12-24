@@ -1,18 +1,30 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-24T06:57:28.631Z",
+  "fetched": "2026-12-24T14:39:53.319Z",
   "items": [
     {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "published": "2026-12-24T05:21:40.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "published": "2026-12-24T13:27:00.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "published": "2026-12-24T12:22:55.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Drone restrictions introduced at over 150 UK defence sites",
       "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-      "published": "2026-12-24T00:00:08.000Z",
+      "published": "2026-12-24T09:11:03.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+      "published": "2026-12-24T12:08:05.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Who died in 2026? Notable deaths of the year",
@@ -21,34 +33,22 @@
       "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "One in four Church of England senior bishop posts vacant at Christmas",
-      "summary": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
-      "published": "2026-12-24T06:00:04.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss"
+      "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
+      "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
+      "published": "2026-12-24T09:11:00.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
-      "summary": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
-      "published": "2026-12-23T22:00:01.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss"
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "published": "2026-12-24T11:29:05.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "published": "2026-12-24T02:24:17.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "The complicated politics of Clint Eastwood",
-      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-      "published": "2026-12-23T22:56:45.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "published": "2026-12-23T23:54:02.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published": "2026-12-24T12:32:00.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
