@@ -1,6 +1,6 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-25T20:00:12.509Z",
+  "fetched": "2026-12-25T23:49:54.149Z",
   "items": [
     {
       "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
@@ -15,22 +15,16 @@
       "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "published": "2026-12-25T23:21:36.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Strictly Come Dancing crowns its Christmas champions",
       "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
       "published": "2026-12-25T18:38:38.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-      "published": "2026-12-25T13:03:48.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-      "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-      "published": "2026-12-25T15:19:36.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -43,6 +37,12 @@
       "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
       "published": "2026-12-25T17:42:42.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+      "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+      "published": "2026-12-25T15:19:36.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
