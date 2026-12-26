@@ -1,6 +1,6 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-26T16:55:46.367Z",
+  "fetched": "2026-12-26T20:37:06.908Z",
   "items": [
     {
       "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
@@ -15,20 +15,14 @@
       "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
-      "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
-      "published": "2026-12-26T16:14:45.000Z",
-      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+      "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
       "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
       "published": "2026-12-26T16:34:51.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "published": "2026-12-26T13:05:14.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
@@ -39,16 +33,22 @@
       "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "published": "2026-12-26T19:03:59.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "published": "2026-12-26T16:45:35.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
       "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
       "published": "2026-12-26T00:00:29.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-      "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-      "published": "2026-12-26T00:00:17.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
