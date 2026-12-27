@@ -1,7 +1,13 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-24T14:39:53.463Z",
+  "fetched": "2026-12-27T00:17:15.635Z",
   "items": [
+    {
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "published": "2026-12-26T22:00:02.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
       "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
@@ -43,12 +49,6 @@
       "summary": "Newcastle fan Raul Kohli speaks about the club's victory against Brentford, the players that have proven their worth this season and the hopes for Europe... or maybe even the title?",
       "published": "2026-12-19T15:52:48.000Z",
       "link": "https://www.bbc.co.uk/sport/football/videos/c6dj1jm0pwyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Jaissle on Newcastle's new stadium plans",
-      "summary": "Matthias Jaissle talks about Newcastle's plans to build a new stadium rather than redevelop St James' Park.",
-      "published": "2026-12-17T17:12:56.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c9j3kkzvem4eo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
