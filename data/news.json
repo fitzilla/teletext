@@ -1,7 +1,13 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-27T06:14:07.748Z",
+  "fetched": "2026-12-27T13:46:55.730Z",
   "items": [
+    {
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "published": "2026-12-27T12:53:59.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "England faces more water restrictions this summer unless heavy rain falls",
       "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
@@ -9,46 +15,40 @@
       "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "2026-12-27T05:17:18.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+      "published": "2026-12-27T11:17:00.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "published": "2026-12-27T00:40:13.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "published": "2026-12-27T13:34:38.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
-      "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
-      "published": "2026-12-26T16:34:51.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "published": "2026-12-27T12:01:12.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-      "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
-      "published": "2026-12-26T13:35:20.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "published": "2026-12-27T02:07:06.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
-      "summary": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
-      "published": "2026-12-26T13:18:48.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
-      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
+      "summary": "How much attention did you pay to what happened in the world between July and September?",
       "published": "2026-12-26T23:51:05.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "published": "2026-12-27T06:23:46.000Z",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Korean food is having a global moment but is struggling at home",
+      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "published": "2026-12-26T23:05:52.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
