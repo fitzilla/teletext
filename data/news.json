@@ -1,24 +1,42 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-27T13:46:55.730Z",
+  "fetched": "2026-12-27T18:40:10.494Z",
   "items": [
     {
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "2026-12-27T12:53:59.000Z",
+      "published": "2026-12-27T17:51:10.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-      "published": "2026-12-27T05:08:33.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "published": "2026-12-27T14:00:47.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-      "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
-      "published": "2026-12-27T11:17:00.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+      "published": "2026-12-27T18:02:59.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "published": "2026-12-27T18:18:37.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+      "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+      "published": "2026-12-27T15:45:04.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Atkinson keeps England alive in gripping Test",
+      "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+      "published": "2026-12-27T15:54:26.000Z",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -27,28 +45,10 @@
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "published": "2026-12-27T12:01:12.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
-      "summary": "How much attention did you pay to what happened in the world between July and September?",
-      "published": "2026-12-26T23:51:05.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
-      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-      "published": "2026-12-27T06:23:46.000Z",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Korean food is having a global moment but is struggling at home",
-      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "published": "2026-12-26T23:05:52.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
+      "title": "US northeast braces for another powerful winter storm",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "published": "2026-12-27T17:48:06.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
