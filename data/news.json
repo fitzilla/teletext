@@ -1,54 +1,54 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-28T02:35:45.544Z",
+  "fetched": "2026-12-28T10:42:50.462Z",
   "items": [
     {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "2026-12-27T17:51:10.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "published": "2026-12-28T10:28:26.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "published": "2026-12-28T09:35:35.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "published": "2026-12-28T09:09:15.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+      "published": "2026-12-28T03:49:15.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+      "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+      "published": "2026-12-28T04:29:56.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "published": "2026-12-27T22:57:46.000Z",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "published": "2026-12-28T08:29:23.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "published": "2026-12-27T23:05:52.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "published": "2026-12-28T03:37:58.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
       "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
       "published": "2026-12-27T23:45:03.000Z",
       "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "published": "2026-12-27T19:16:26.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "published": "2026-12-27T19:07:14.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "published": "2026-12-27T21:08:48.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
-      "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
-      "published": "2026-12-27T15:45:04.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
