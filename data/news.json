@@ -1,6 +1,6 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-27T22:44:30.948Z",
+  "fetched": "2026-12-28T02:35:45.544Z",
   "items": [
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -11,13 +11,19 @@
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "published": "2026-12-27T22:34:25.000Z",
+      "published": "2026-12-27T22:57:46.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "published": "2026-12-27T23:05:52.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
       "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-      "published": "2026-12-27T22:35:16.000Z",
+      "published": "2026-12-27T23:45:03.000Z",
       "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -43,12 +49,6 @@
       "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
       "published": "2026-12-27T15:45:04.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "published": "2026-12-27T22:37:54.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
