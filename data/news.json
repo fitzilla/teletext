@@ -1,54 +1,54 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-28T10:42:50.462Z",
+  "fetched": "2026-12-28T21:18:01.142Z",
   "items": [
     {
-      "title": "Why has the US struck Cuba and what do we know so far?",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "published": "2026-12-28T21:15:46.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "published": "2026-12-28T20:14:24.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+      "published": "2026-12-28T20:12:48.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "What we know so far about US attack on Cuba",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "published": "2026-12-28T10:28:26.000Z",
+      "published": "2026-12-28T20:28:25.000Z",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-      "published": "2026-12-28T09:35:35.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+      "published": "2026-12-28T21:01:46.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "published": "2026-12-28T20:03:17.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Sir Tony Robinson to join EastEnders for special appearance",
+      "summary": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+      "published": "2026-12-28T20:00:02.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
       "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
       "published": "2026-12-28T09:09:15.000Z",
       "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
-      "published": "2026-12-28T03:49:15.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-      "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-      "published": "2026-12-28T04:29:56.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "published": "2026-12-28T08:29:23.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "published": "2026-12-28T03:37:58.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-      "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-      "published": "2026-12-27T23:45:03.000Z",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

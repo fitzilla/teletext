@@ -1,7 +1,19 @@
 {
   "source": "BBC Sport",
-  "fetched": "2026-12-27T13:46:55.920Z",
+  "fetched": "2026-12-28T21:18:01.224Z",
   "items": [
+    {
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "published": "2026-12-28T16:21:26.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "published": "2026-12-28T12:02:20.000Z",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "‘With Woltemade we'd be in a title race’ says Newcastle fan",
       "summary": "Newcastle fan Raul Kohli feels that if the club still had Nick Woltemade up front they'd be in a title race.",
@@ -37,18 +49,6 @@
       "summary": "A dementia centre in North Tyneside has been getting to know Newcastle United's Under-21s.",
       "published": "2026-12-21T16:14:20.000Z",
       "link": "https://www.bbc.co.uk/news/videos/cv5yy866wk1do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "How Brentford's substitute keeper was caught in 'perfect storm'",
-      "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
-      "published": "2026-12-20T00:34:23.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cqr7g7dpvp88o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "published": "2026-12-19T17:35:14.000Z",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
