@@ -1,18 +1,30 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-29T11:54:48.044Z",
+  "fetched": "2026-12-29T19:29:26.801Z",
   "items": [
     {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-      "published": "2026-12-29T02:49:28.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "published": "2026-12-29T15:51:58.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "published": "2026-12-29T01:01:47.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
+      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "published": "2026-12-29T16:09:29.000Z",
+      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "published": "2026-12-29T16:44:33.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "published": "2026-12-29T16:18:28.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
@@ -21,34 +33,22 @@
       "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Discounter retailer Poundstretcher on brink of administration",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "published": "2026-12-29T11:34:35.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-      "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-      "published": "2026-12-29T03:21:17.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+      "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
       "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
       "published": "2026-12-29T11:27:13.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "published": "2026-12-28T20:03:17.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "published": "2026-12-29T13:57:24.000Z",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Special educational needs reform rollout 'patchy', minister says",
-      "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
-      "published": "2026-12-29T03:11:34.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss"
+      "title": "Tribute to dad stabbed outside home on Christmas Day",
+      "summary": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
+      "published": "2026-12-29T16:06:35.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
