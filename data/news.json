@@ -1,7 +1,13 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-29T19:29:26.801Z",
+  "fetched": "2026-12-30T00:56:01.466Z",
   "items": [
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "published": "2026-12-29T20:40:58.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "UK 'can't support' US strikes on Cuba, says Burnham",
       "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
@@ -21,16 +27,10 @@
       "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "published": "2026-12-29T16:18:28.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-      "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
-      "published": "2026-12-29T05:48:49.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
+      "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+      "published": "2026-12-29T23:45:50.000Z",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
@@ -39,10 +39,10 @@
       "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-      "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
-      "published": "2026-12-29T13:57:24.000Z",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss"
+      "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+      "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+      "published": "2026-12-29T22:12:18.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Tribute to dad stabbed outside home on Christmas Day",
