@@ -1,24 +1,30 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-31T17:39:07.803Z",
+  "fetched": "2026-12-31T23:01:25.555Z",
   "items": [
+    {
+      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+      "published": "2026-12-31T22:01:34.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "published": "2026-12-31T13:29:33.000Z",
+      "published": "2026-12-31T17:53:40.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "published": "2026-12-31T07:20:23.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "published": "2026-12-31T17:51:20.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "published": "2026-12-31T08:35:33.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+      "title": "Child killer Mary Bell has died",
+      "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+      "published": "2026-12-31T21:54:34.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
@@ -33,22 +39,16 @@
       "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "published": "2026-12-31T12:33:17.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      "title": "Murder arrest as Battersea stab victim named",
+      "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+      "published": "2026-12-31T21:08:31.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-      "summary": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
-      "published": "2026-12-31T15:45:42.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "published": "2026-12-31T14:55:56.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "published": "2026-12-31T21:46:27.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
