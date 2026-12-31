@@ -1,36 +1,42 @@
 {
   "source": "BBC News",
-  "fetched": "2026-12-31T02:05:15.091Z",
+  "fetched": "2026-12-31T09:41:16.688Z",
   "items": [
     {
       "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
       "published": "2026-12-30T23:56:58.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Mums who pushed for online safety changes get New Year Honours",
-      "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-      "published": "2026-12-30T22:32:39.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss"
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "published": "2026-12-31T09:34:08.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "published": "2026-12-30T21:03:27.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "published": "2026-12-31T07:20:23.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "published": "2026-12-31T00:07:05.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "published": "2026-12-31T08:35:33.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
       "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-      "published": "2026-12-30T20:19:05.000Z",
+      "published": "2026-12-31T04:15:32.000Z",
       "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "published": "2026-12-31T09:21:59.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "The dogs that survived a house of 'horror' and found loving homes",
@@ -43,12 +49,6 @@
       "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
       "published": "2026-12-31T00:10:50.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "published": "2026-12-30T16:12:12.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
