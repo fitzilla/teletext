@@ -1,54 +1,54 @@
 {
   "source": "BBC News",
-  "fetched": "2027-01-02T01:24:51.800Z",
+  "fetched": "2027-01-02T08:00:36.352Z",
   "items": [
+    {
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "published": "2027-01-02T03:28:53.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "published": "2027-01-02T07:48:16.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
       "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "published": "2027-01-01T23:42:46.000Z",
+      "published": "2027-01-02T07:31:51.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
-      "summary": "The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.",
-      "published": "2027-01-02T00:42:46.000Z",
+      "title": "We're hearing sirens and seeing flares: BBC reporter in Jerusalem",
+      "summary": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
+      "published": "2027-01-02T05:01:01.000Z",
       "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Storm Eric brings snow and ice for parts of the UK",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
-      "published": "2027-01-02T00:36:58.000Z",
+      "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+      "published": "2027-01-02T07:05:48.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Energy bills rise for millions as price cap jumps by 26%",
-      "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
-      "published": "2027-01-01T10:43:50.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "published": "2027-01-02T06:01:22.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "summary": "The opener of the latest series has attracted positive reviews from critics.",
+      "published": "2027-01-02T05:27:29.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Inside the Havana shipyard targeted by US strikes",
       "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "published": "2027-01-01T17:12:38.000Z",
       "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "published": "2027-01-01T17:37:50.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Nigel Farage marries long-term partner Laure Ferrari",
-      "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-      "published": "2027-01-01T19:33:30.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-      "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
-      "published": "2027-01-01T21:47:59.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
